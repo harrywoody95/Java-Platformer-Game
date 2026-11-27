@@ -1,48 +1,67 @@
+# 2D Platformer Engine + Game (Java)
 
-# **Extraction 2D Platformer Java game + Game Engine**
+A 2D platformer game engine with an extraction-style game built on top of it, written in pure Java with no external libraries.
 
-The purpose of this project is for me to learn and use java as a programming lanuage and use Object orientated programming. The Project is a 2D Platformer game engine with a Extraction type game built inside of it.
+This project was created to strengthen my understanding of Java and object-oriented design by building both an engine and a playable game from scratch.
 
 ---
+
+## Gameplay
+
+![Gameplay Demo](Platformer_Game_Engine/res/java1.gif)
+![Gameplay Demo](Platformer_Game_Engine/res/java2.gif)
+![Gameplay Demo](Platformer_Game_Engine/res/java3.gif)
 
 ## Features
 
-- **No dependentcies** — This game was built using the standard java libraries.
-- **Animations and sprites** — Sprites sourced from itch.io and animations constructed in game and changed dynamically.
-- **Collision Detection** — Collision detection system.
-- **Game map** — Map loaded from txt file. Background is a paralax scrolling background.
+- Custom 2D game engine
+- Separation of engine and game logic
+- Sprite rendering and animations
+- Collision detection
+- Tile-based map loaded from text files
+- Parallax scrolling background
+- Player movement and basic game mechanics
 
 ---
 
-## Usage / Installation
+## Technologies
 
-Due to the game being at an early stage in development, installation and build instruction have not be finialised. I will update this section when I have formally made uage and installation instructions. 
-
----
-
-## Architecture
-
-I have tried to keep the Game engine and Game seperate in the project. Therefore you will find the game engine structure within the Engine package and the game structure inside of the Game package. There is also a Main package that just containes the Main.java
+- Java (standard library only — no external dependencies)
 
 ---
 
+## Project Structure
 
-## Testing / Debugging
+- `Engine` package – core engine systems
+- `Game` package – game-specific logic and content
+- `Main` package – entry point
 
-I am running my own tests as I continue with the project. I am debugging while I am writing the project. If anyone finds a bug using the project please let me know.
+The engine and game were deliberately kept separate to practise clean architecture and separation of concerns.
 
 ---
 
-## Contributing
+## How to Run
 
-People are welconme to take my project and do what you want with it. I will not formally take contributions as this project is for me to learn how to code in java as well as debug and increase my overall programming knowledge. But feel free to take the project as it is and build upon it as you wish 
+1. Clone the repository
+2. Open the project in your preferred Java IDE (IntelliJ, Eclipse, or VS Code)
+3. Run the `Main` class
 
+> Note: The project is still in an early stage. Formal build instructions and packaging may be added later.
+
+---
+
+## What I Learned
+
+- Object-oriented design in Java
+- Separating engine systems from game logic
+- Implementing collision detection
+- Working with sprites and frame-based animation
+- Loading and rendering tile maps
+- Managing a game loop in pure Java
 
 ---
 
 ## Acknowledgements
 
-I have been following a tutorial on Youtube by RhiSnow on 2d game devlopment in java. You will notice my project may share similarities with the project shown in these tutorials however I have tried to make it as original as possible. The game assets I am using have all been found on Itch.io and are free for use. For all the game content creators on Itch.io I would like to say a special thank you.
-
----
+This project was developed while learning 2D game development in Java. Some structural ideas were inspired by tutorials, but the implementation and design decisions were made independently. Game assets were sourced from itch.io and are free to use.
 
